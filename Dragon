@@ -1,5 +1,3 @@
-import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
-
 /**
  * Adds a dragon actor to the world which will then move and create a fireball object at its location every 5 seconds
  * 
@@ -12,6 +10,7 @@ public class Dragon extends Actor
      * Act - do whatever the Dragon wants to do. This method is called whenever
      * the 'Act' or 'Run' button gets pressed in the environment.
      */
+    GreenfootSound fireballShot = new GreenfootSound("53439420-retro-zap-sound-06-474813.mp3");
     long lastAdded = System.currentTimeMillis();
     public void act()
     {
@@ -33,5 +32,7 @@ public class Dragon extends Actor
     }
     public void breatheFire() {
         getWorld().addObject(new Fireball(), getX(), getY());
+        fireballShot.play();
     }
 }
+
