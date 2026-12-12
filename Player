@@ -1,5 +1,3 @@
-import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
-
 /**
  * Provides Movement for the player and allows it to pass between sides of the world
  * 
@@ -36,19 +34,19 @@ public class Player extends Actor
     public void movement() {
         if (Greenfoot.isKeyDown("up")) 
         {
-            setLocation(getX(), getY() - 4);
+            setLocation(getX(), getY() - 5);
         }
         if (Greenfoot.isKeyDown("down"))
         {
-            setLocation(getX(), getY() + 4);
+            setLocation(getX(), getY() + 5);
         }
         if (Greenfoot.isKeyDown("left"))
         {
-            setLocation(getX() - 4, getY());
+            setLocation(getX() - 5, getY());
         }
         if (Greenfoot.isKeyDown("right"))
         {
-            setLocation(getX() + 4, getY());
+            setLocation(getX() + 5, getY());
         }
     }    
     public void wallLoop() {
